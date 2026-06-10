@@ -208,6 +208,3 @@ ros2 action send_goal /dist_turtle my_first_package_msgs/action/DistTurtle "{lin
 
 - [ROS 2 Humble 공식 문서](https://docs.ros.org/en/humble/)
 
-## 📄 라이선스
-
-MIT License
