@@ -31,14 +31,16 @@ class DistTurtleServer(Node):
         self.publisher = self.create_publisher(Twist, '/turtle1/cmd_vel', 10)
         self.action_server = ActionServer(self, DistTurtle, 'dist_turtle', self.execute_callback)
         
-        param_desc_quantile = ParameterDescripto(
-            description = 'Quantile time to check the distance',
-            floating_point_range = FloatingPointRange(
-                from_value = 0.0,
-                to_value = 1.0,
-                step = 0.01
-            )
+        param_desc_quantile = ParameterDescriptor(
+            description='Quantile time to check the distance',
+            floating_point_range=[
+            FloatingPointRange(
+                from_value=0.0,
+                to_value=1.0,
+                step=0.01
         )
+    ]
+)
 
         
         
