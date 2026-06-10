@@ -154,7 +154,9 @@ float64[] theta     # 각 로봇의 각도
 ```
 
 **Turtlesim 활용:** 여러 거북이를 동시에 생성
-![DistTurtle Action](picture/Action.png)
+
+![DistTurtle Action](picture/Multi.png)
+
 **📌 사용 예시:**
 ```bash
 # 터미널 1 - Turtlesim 시작
@@ -187,6 +189,7 @@ float32 remained_dist  # 남은 거리
 ```
 
 **Turtlesim 활용:** 거북이가 지정된 거리를 이동하는 동안 실시간 진행 상황 전달
+
 ![DistTurtle Action](picture/Action.png)
 
 **📌 사용 예시:**
