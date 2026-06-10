@@ -1,0 +1,348 @@
+[0.000000] (-) TimerEvent: {}
+[0.003242] (my_first_package_msgs) JobQueued: {'identifier': 'my_first_package_msgs', 'dependencies': OrderedDict()}
+[0.003283] (my_first_package_msgs) JobStarted: {'identifier': 'my_first_package_msgs'}
+[0.021757] (my_first_package_msgs) JobProgress: {'identifier': 'my_first_package_msgs', 'progress': 'cmake'}
+[0.024839] (my_first_package_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/lee/ros2_study/src/my_first_package_msgs', '-DCMAKE_INSTALL_PREFIX=/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs'], 'cwd': '/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'ko:en'), ('USER', 'lee'), ('LC_TIME', 'ko_KR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/lee/ros2_study/install/my_first_package_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lee'), ('OLDPWD', '/home/lee'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('MANAGERPID', '1638'), ('SYSTEMD_EXEC_PID', '1823'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5278'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/lee/ros2_study/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lee'), ('JOURNAL_STREAM', '8:11062'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lee'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/lee/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lee-VirtualBox:@/tmp/.ICE-unix/1794,unix/lee-VirtualBox:/tmp/.ICE-unix/1794'), ('INVOCATION_ID', '950679d436524cd99ce37a9074252829'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'ko_KR.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.BZX9O3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '13'), ('AMENT_PREFIX_PATH', '/home/lee/ros2_study/install/my_first_package_msgs:/home/lee/ros2_study/install/my_first_package:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:5764624d-b669-401c-804f-9196c371d229'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/lee/ros2_study/install/my_first_package_msgs/local/lib/python3.10/dist-packages:/home/lee/ros2_study/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/lee/ros2_study/install/my_first_package_msgs:/home/lee/ros2_study/install/my_first_package:/opt/ros/humble')]), 'shell': False}
+[0.106010] (-) TimerEvent: {}
+[0.213198] (-) TimerEvent: {}
+[0.315678] (-) TimerEvent: {}
+[0.418081] (-) TimerEvent: {}
+[0.519680] (-) TimerEvent: {}
+[0.621210] (-) TimerEvent: {}
+[0.728878] (-) TimerEvent: {}
+[0.829655] (-) TimerEvent: {}
+[0.864789] (my_first_package_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.933498] (-) TimerEvent: {}
+[1.069262] (-) TimerEvent: {}
+[1.173124] (-) TimerEvent: {}
+[1.276679] (-) TimerEvent: {}
+[1.378637] (-) TimerEvent: {}
+[1.402707] (my_first_package_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.463626] (my_first_package_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.481223] (-) TimerEvent: {}
+[1.584802] (-) TimerEvent: {}
+[1.687098] (-) TimerEvent: {}
+[1.728008] (my_first_package_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.745989] (my_first_package_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.747415] (my_first_package_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.773185] (my_first_package_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.783843] (my_first_package_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.788662] (-) TimerEvent: {}
+[1.892250] (-) TimerEvent: {}
+[1.995066] (-) TimerEvent: {}
+[2.000917] (my_first_package_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.013156] (my_first_package_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.014054] (my_first_package_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.014983] (my_first_package_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.067539] (my_first_package_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[2.111929] (-) TimerEvent: {}
+[2.215290] (-) TimerEvent: {}
+[2.319004] (-) TimerEvent: {}
+[2.405486] (my_first_package_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[2.419514] (-) TimerEvent: {}
+[2.525513] (-) TimerEvent: {}
+[2.626494] (-) TimerEvent: {}
+[2.728172] (-) TimerEvent: {}
+[2.740534] (my_first_package_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[2.772859] (my_first_package_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.799024] (my_first_package_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[2.833624] (-) TimerEvent: {}
+[2.935386] (-) TimerEvent: {}
+[2.968417] (my_first_package_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.036104] (-) TimerEvent: {}
+[3.136674] (-) TimerEvent: {}
+[3.239626] (-) TimerEvent: {}
+[3.342627] (-) TimerEvent: {}
+[3.443586] (-) TimerEvent: {}
+[3.544874] (-) TimerEvent: {}
+[3.566622] (my_first_package_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[3.650757] (-) TimerEvent: {}
+[3.757326] (-) TimerEvent: {}
+[3.859919] (-) TimerEvent: {}
+[3.903999] (my_first_package_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.962595] (-) TimerEvent: {}
+[4.073460] (-) TimerEvent: {}
+[4.175754] (-) TimerEvent: {}
+[4.279691] (-) TimerEvent: {}
+[4.323195] (my_first_package_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.367194] (my_first_package_msgs) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[4.380134] (-) TimerEvent: {}
+[4.383546] (my_first_package_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[4.480597] (-) TimerEvent: {}
+[4.495149] (my_first_package_msgs) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[4.498592] (my_first_package_msgs) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[4.498907] (my_first_package_msgs) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[4.498988] (my_first_package_msgs) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[4.557120] (my_first_package_msgs) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[4.581235] (-) TimerEvent: {}
+[4.682591] (-) TimerEvent: {}
+[4.785911] (-) TimerEvent: {}
+[4.828535] (my_first_package_msgs) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[4.886705] (-) TimerEvent: {}
+[4.989216] (-) TimerEvent: {}
+[5.028830] (my_first_package_msgs) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[5.032964] (my_first_package_msgs) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs/rosidl_generator_c>;$<BUILD_INTERFACE:/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs/rosidl_typesupport_fastrtps_c>;$<BUILD_INTERFACE:/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs/rosidl_typesupport_introspection_c>;$<BUILD_INTERFACE:/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs/rosidl_generator_cpp>;$<BUILD_INTERFACE:/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs/rosidl_typesupport_fastrtps_cpp>;$<BUILD_INTERFACE:/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs/rosidl_typesupport_introspection_cpp>;/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs/rosidl_generator_c;/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs/rosidl_generator_py\n'}
+[5.033301] (my_first_package_msgs) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[5.042881] (my_first_package_msgs) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[5.058944] (my_first_package_msgs) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[5.069781] (my_first_package_msgs) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[5.089960] (-) TimerEvent: {}
+[5.098109] (my_first_package_msgs) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[5.098549] (my_first_package_msgs) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[5.102754] (my_first_package_msgs) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[5.123088] (my_first_package_msgs) StdoutLine: {'line': b'-- Configuring done\n'}
+[5.190825] (-) TimerEvent: {}
+[5.265147] (my_first_package_msgs) StdoutLine: {'line': b'-- Generating done\n'}
+[5.291446] (-) TimerEvent: {}
+[5.292573] (my_first_package_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs\n'}
+[5.315374] (my_first_package_msgs) CommandEnded: {'returncode': 0}
+[5.319203] (my_first_package_msgs) JobProgress: {'identifier': 'my_first_package_msgs', 'progress': 'build'}
+[5.329282] (my_first_package_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs', '--', '-j6', '-l6'], 'cwd': '/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'ko:en'), ('USER', 'lee'), ('LC_TIME', 'ko_KR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/lee/ros2_study/install/my_first_package_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lee'), ('OLDPWD', '/home/lee'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('MANAGERPID', '1638'), ('SYSTEMD_EXEC_PID', '1823'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5278'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/lee/ros2_study/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lee'), ('JOURNAL_STREAM', '8:11062'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lee'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/lee/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lee-VirtualBox:@/tmp/.ICE-unix/1794,unix/lee-VirtualBox:/tmp/.ICE-unix/1794'), ('INVOCATION_ID', '950679d436524cd99ce37a9074252829'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'ko_KR.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.BZX9O3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '13'), ('AMENT_PREFIX_PATH', '/home/lee/ros2_study/install/my_first_package_msgs:/home/lee/ros2_study/install/my_first_package:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:5764624d-b669-401c-804f-9196c371d229'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/lee/ros2_study/install/my_first_package_msgs/local/lib/python3.10/dist-packages:/home/lee/ros2_study/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/lee/ros2_study/install/my_first_package_msgs:/home/lee/ros2_study/install/my_first_package:/opt/ros/humble')]), 'shell': False}
+[5.394934] (-) TimerEvent: {}
+[5.489897] (my_first_package_msgs) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[5.496299] (-) TimerEvent: {}
+[5.517453] (my_first_package_msgs) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[5.527328] (my_first_package_msgs) StdoutLine: {'line': b'[  9%] \x1b[34m\x1b[1mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[5.564593] (my_first_package_msgs) StdoutLine: {'line': b'[  9%] Built target ament_cmake_python_copy_my_first_package_msgs\n'}
+[5.596943] (-) TimerEvent: {}
+[5.941685] (my_first_package_msgs) StdoutLine: {'line': b'[  9%] Built target my_first_package_msgs__rs\n'}
+[5.941922] (-) TimerEvent: {}
+[6.043851] (my_first_package_msgs) StdoutLine: {'line': b'[  9%] Built target my_first_package_msgs__cpp\n'}
+[6.044057] (-) TimerEvent: {}
+[6.073241] (my_first_package_msgs) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/my_first_package_msgs__rosidl_generator_c.dir/rosidl_generator_c/my_first_package_msgs/msg/detail/cmd_and_pose_vel__functions.c.o\x1b[0m\n'}
+[6.079935] (my_first_package_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[6.094635] (my_first_package_msgs) StdoutLine: {'line': b'[ 18%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.094833] (my_first_package_msgs) StdoutLine: {'line': b'[ 18%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.094914] (my_first_package_msgs) StdoutLine: {'line': b'creating my_first_package_msgs.egg-info\n'}
+[6.095000] (my_first_package_msgs) StdoutLine: {'line': b'writing my_first_package_msgs.egg-info/PKG-INFO\n'}
+[6.095067] (my_first_package_msgs) StdoutLine: {'line': b'writing dependency_links to my_first_package_msgs.egg-info/dependency_links.txt\n'}
+[6.095135] (my_first_package_msgs) StdoutLine: {'line': b'writing top-level names to my_first_package_msgs.egg-info/top_level.txt\n'}
+[6.095615] (my_first_package_msgs) StdoutLine: {'line': b"writing manifest file 'my_first_package_msgs.egg-info/SOURCES.txt'\n"}
+[6.096963] (my_first_package_msgs) StdoutLine: {'line': b"reading manifest file 'my_first_package_msgs.egg-info/SOURCES.txt'\n"}
+[6.097040] (my_first_package_msgs) StdoutLine: {'line': b"writing manifest file 'my_first_package_msgs.egg-info/SOURCES.txt'\n"}
+[6.111501] (my_first_package_msgs) StdoutLine: {'line': b'[ 21%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[6.145278] (-) TimerEvent: {}
+[6.174306] (my_first_package_msgs) StdoutLine: {'line': b'[ 21%] Built target ament_cmake_python_build_my_first_package_msgs_egg\n'}
+[6.245664] (-) TimerEvent: {}
+[6.353745] (-) TimerEvent: {}
+[6.437248] (my_first_package_msgs) StdoutLine: {'line': b'[ 25%] \x1b[32m\x1b[1mLinking C shared library libmy_first_package_msgs__rosidl_generator_c.so\x1b[0m\n'}
+[6.454602] (-) TimerEvent: {}
+[6.555951] (-) TimerEvent: {}
+[6.577741] (my_first_package_msgs) StdoutLine: {'line': b'[ 25%] Built target my_first_package_msgs__rosidl_generator_c\n'}
+[6.605985] (my_first_package_msgs) StdoutLine: {'line': b'[ 28%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.606895] (my_first_package_msgs) StdoutLine: {'line': b'[ 31%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[6.615665] (my_first_package_msgs) StdoutLine: {'line': b'[ 34%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.643637] (my_first_package_msgs) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/my_first_package_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_first_package_msgs/msg/cmd_and_pose_vel__type_support.cpp.o\x1b[0m\n'}
+[6.651223] (my_first_package_msgs) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/my_first_package_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_first_package_msgs/msg/detail/dds_fastrtps/cmd_and_pose_vel__type_support.cpp.o\x1b[0m\n'}
+[6.658251] (my_first_package_msgs) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/my_first_package_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_first_package_msgs/msg/detail/cmd_and_pose_vel__type_support.cpp.o\x1b[0m\n'}
+[6.658450] (-) TimerEvent: {}
+[6.865944] (-) TimerEvent: {}
+[6.967988] (-) TimerEvent: {}
+[7.018129] (my_first_package_msgs) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/my_first_package_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_first_package_msgs/msg/cmd_and_pose_vel__type_support.cpp.o\x1b[0m\n'}
+[7.054248] (my_first_package_msgs) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/my_first_package_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_first_package_msgs/msg/detail/cmd_and_pose_vel__type_support_c.cpp.o\x1b[0m\n'}
+[7.055593] (my_first_package_msgs) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding C object CMakeFiles/my_first_package_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_first_package_msgs/msg/detail/cmd_and_pose_vel__type_support.c.o\x1b[0m\n'}
+[7.070867] (-) TimerEvent: {}
+[7.173039] (-) TimerEvent: {}
+[7.204676] (my_first_package_msgs) StdoutLine: {'line': b'[ 56%] \x1b[32m\x1b[1mLinking C shared library libmy_first_package_msgs__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[7.233205] (my_first_package_msgs) StdoutLine: {'line': b'[ 59%] \x1b[32m\x1b[1mLinking CXX shared library libmy_first_package_msgs__rosidl_typesupport_c.so\x1b[0m\n'}
+[7.273806] (-) TimerEvent: {}
+[7.308934] (my_first_package_msgs) StdoutLine: {'line': b'[ 59%] Built target my_first_package_msgs__rosidl_typesupport_introspection_c\n'}
+[7.351843] (my_first_package_msgs) StdoutLine: {'line': b'[ 59%] Built target my_first_package_msgs__rosidl_typesupport_c\n'}
+[7.452707] (-) TimerEvent: {}
+[7.544984] (my_first_package_msgs) StdoutLine: {'line': b'[ 62%] \x1b[32m\x1b[1mLinking CXX shared library libmy_first_package_msgs__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[7.554206] (-) TimerEvent: {}
+[7.654571] (my_first_package_msgs) StdoutLine: {'line': b'[ 62%] Built target my_first_package_msgs__rosidl_typesupport_cpp\n'}
+[7.654793] (-) TimerEvent: {}
+[7.757543] (-) TimerEvent: {}
+[7.789629] (my_first_package_msgs) StdoutLine: {'line': b'[ 65%] \x1b[32m\x1b[1mLinking CXX shared library libmy_first_package_msgs__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[7.811788] (my_first_package_msgs) StdoutLine: {'line': b'[ 68%] \x1b[32m\x1b[1mLinking CXX shared library libmy_first_package_msgs__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[7.856829] (-) TimerEvent: {}
+[7.870576] (my_first_package_msgs) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX shared library libmy_first_package_msgs__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[7.900504] (my_first_package_msgs) StdoutLine: {'line': b'[ 71%] Built target my_first_package_msgs__rosidl_typesupport_introspection_cpp\n'}
+[7.958119] (-) TimerEvent: {}
+[8.002166] (my_first_package_msgs) StdoutLine: {'line': b'[ 71%] Built target my_first_package_msgs__rosidl_typesupport_fastrtps_c\n'}
+[8.057555] (my_first_package_msgs) StdoutLine: {'line': b'[ 71%] Built target my_first_package_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[8.058722] (-) TimerEvent: {}
+[8.116094] (my_first_package_msgs) StdoutLine: {'line': b'[ 71%] Built target my_first_package_msgs\n'}
+[8.159572] (-) TimerEvent: {}
+[8.168872] (my_first_package_msgs) StdoutLine: {'line': b'[ 75%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[8.287171] (-) TimerEvent: {}
+[8.412170] (-) TimerEvent: {}
+[8.516465] (-) TimerEvent: {}
+[8.620761] (-) TimerEvent: {}
+[8.629230] (my_first_package_msgs) StdoutLine: {'line': b'[ 75%] Built target my_first_package_msgs__py\n'}
+[8.692444] (my_first_package_msgs) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding C object CMakeFiles/my_first_package_msgs__rosidl_generator_py.dir/rosidl_generator_py/my_first_package_msgs/msg/_cmd_and_pose_vel_s.c.o\x1b[0m\n'}
+[8.720911] (-) TimerEvent: {}
+[8.825527] (-) TimerEvent: {}
+[8.931256] (-) TimerEvent: {}
+[9.032449] (-) TimerEvent: {}
+[9.134038] (-) TimerEvent: {}
+[9.235923] (-) TimerEvent: {}
+[9.327165] (my_first_package_msgs) StdoutLine: {'line': b'[ 81%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/my_first_package_msgs/libmy_first_package_msgs__rosidl_generator_py.so\x1b[0m\n'}
+[9.336531] (-) TimerEvent: {}
+[9.436963] (-) TimerEvent: {}
+[9.450823] (my_first_package_msgs) StdoutLine: {'line': b'[ 81%] Built target my_first_package_msgs__rosidl_generator_py\n'}
+[9.539076] (-) TimerEvent: {}
+[9.553639] (my_first_package_msgs) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/my_first_package_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/my_first_package_msgs/_my_first_package_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[9.563124] (my_first_package_msgs) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/my_first_package_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/my_first_package_msgs/_my_first_package_msgs_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[9.584011] (my_first_package_msgs) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/my_first_package_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/my_first_package_msgs/_my_first_package_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[9.656170] (-) TimerEvent: {}
+[9.764802] (-) TimerEvent: {}
+[9.788963] (my_first_package_msgs) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[9.796014] (my_first_package_msgs) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[9.823271] (my_first_package_msgs) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[9.867994] (-) TimerEvent: {}
+[9.909838] (my_first_package_msgs) StdoutLine: {'line': b'[100%] Built target my_first_package_msgs__rosidl_typesupport_c__pyext\n'}
+[9.918056] (my_first_package_msgs) StdoutLine: {'line': b'[100%] Built target my_first_package_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[9.948124] (my_first_package_msgs) StdoutLine: {'line': b'[100%] Built target my_first_package_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[9.968151] (-) TimerEvent: {}
+[9.985850] (my_first_package_msgs) CommandEnded: {'returncode': 0}
+[9.986384] (my_first_package_msgs) JobProgress: {'identifier': 'my_first_package_msgs', 'progress': 'install'}
+[10.027238] (my_first_package_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs'], 'cwd': '/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'ko:en'), ('USER', 'lee'), ('LC_TIME', 'ko_KR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/lee/ros2_study/install/my_first_package_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lee'), ('OLDPWD', '/home/lee'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('MANAGERPID', '1638'), ('SYSTEMD_EXEC_PID', '1823'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5278'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/lee/ros2_study/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lee'), ('JOURNAL_STREAM', '8:11062'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lee'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/lee/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lee-VirtualBox:@/tmp/.ICE-unix/1794,unix/lee-VirtualBox:/tmp/.ICE-unix/1794'), ('INVOCATION_ID', '950679d436524cd99ce37a9074252829'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'ko_KR.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.BZX9O3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '13'), ('AMENT_PREFIX_PATH', '/home/lee/ros2_study/install/my_first_package_msgs:/home/lee/ros2_study/install/my_first_package:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:5764624d-b669-401c-804f-9196c371d229'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/lee/ros2_study/install/my_first_package_msgs/local/lib/python3.10/dist-packages:/home/lee/ros2_study/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/lee/ros2_study/install/my_first_package_msgs:/home/lee/ros2_study/install/my_first_package:/opt/ros/humble')]), 'shell': False}
+[10.048515] (my_first_package_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[10.049200] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/ament_index/resource_index/rosidl_interfaces/my_first_package_msgs\n'}
+[10.049372] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs\n'}
+[10.053204] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg\n'}
+[10.053548] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/cmd_and_pose_vel.h\n'}
+[10.053644] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[10.053717] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail\n'}
+[10.053784] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__functions.h\n'}
+[10.054164] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__functions.c\n'}
+[10.054234] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__struct.h\n'}
+[10.054297] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__type_support.h\n'}
+[10.055881] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/environment/library_path.sh\n'}
+[10.056016] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/environment/library_path.dsv\n'}
+[10.056204] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_generator_c.so\n'}
+[10.056279] (my_first_package_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_generator_c.so" to ""\n'}
+[10.056378] (my_first_package_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs\n'}
+[10.057039] (my_first_package_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg\n'}
+[10.057136] (my_first_package_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail\n'}
+[10.057214] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__rosidl_typesupport_fastrtps_c.h\n'}
+[10.057493] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[10.058342] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[10.059310] (my_first_package_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[10.060922] (my_first_package_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs\n'}
+[10.061025] (my_first_package_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg\n'}
+[10.061092] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[10.061281] (my_first_package_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail\n'}
+[10.061385] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__rosidl_typesupport_introspection_c.h\n'}
+[10.061452] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__type_support.c\n'}
+[10.062275] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_introspection_c.so\n'}
+[10.063961] (my_first_package_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[10.064089] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_c.so\n'}
+[10.064962] (my_first_package_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_c.so" to ""\n'}
+[10.065079] (my_first_package_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs\n'}
+[10.065155] (my_first_package_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg\n'}
+[10.065238] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[10.066895] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/cmd_and_pose_vel.hpp\n'}
+[10.067080] (my_first_package_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail\n'}
+[10.067153] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__traits.hpp\n'}
+[10.067222] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__builder.hpp\n'}
+[10.068006] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__type_support.hpp\n'}
+[10.068210] (-) TimerEvent: {}
+[10.071211] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__struct.hpp\n'}
+[10.073048] (my_first_package_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs\n'}
+[10.073234] (my_first_package_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg\n'}
+[10.073346] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[10.073417] (my_first_package_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail\n'}
+[10.073486] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/dds_fastrtps\n'}
+[10.074058] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[10.074189] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[10.074261] (my_first_package_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[10.074339] (my_first_package_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs\n'}
+[10.074954] (my_first_package_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg\n'}
+[10.075024] (my_first_package_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail\n'}
+[10.075090] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__rosidl_typesupport_introspection_cpp.hpp\n'}
+[10.075247] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__type_support.cpp\n'}
+[10.077251] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[10.077689] (my_first_package_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[10.077886] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_cpp.so\n'}
+[10.079288] (my_first_package_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_cpp.so" to ""\n'}
+[10.079753] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/environment/pythonpath.sh\n'}
+[10.079945] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/environment/pythonpath.dsv\n'}
+[10.081097] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs-0.0.0-py3.10.egg-info\n'}
+[10.082139] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[10.084246] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[10.085344] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[10.086325] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[10.086786] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs\n'}
+[10.086872] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/__init__.py\n'}
+[10.086964] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[10.087037] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/libmy_first_package_msgs__rosidl_generator_py.so\n'}
+[10.087106] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/_my_first_package_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[10.087574] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/_my_first_package_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[10.088497] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[10.089449] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/_my_first_package_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[10.089588] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[10.090516] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/msg\n'}
+[10.090668] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/msg/__init__.py\n'}
+[10.091457] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/msg/_cmd_and_pose_vel_s.c\n'}
+[10.091571] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/msg/_cmd_and_pose_vel.py\n'}
+[10.168644] (-) TimerEvent: {}
+[10.189040] (my_first_package_msgs) StdoutLine: {'line': b"Listing '/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs'...\n"}
+[10.189331] (my_first_package_msgs) StdoutLine: {'line': b"Compiling '/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/__init__.py'...\n"}
+[10.189985] (my_first_package_msgs) StdoutLine: {'line': b"Listing '/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/msg'...\n"}
+[10.190070] (my_first_package_msgs) StdoutLine: {'line': b"Compiling '/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/msg/__init__.py'...\n"}
+[10.190139] (my_first_package_msgs) StdoutLine: {'line': b"Compiling '/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/msg/_cmd_and_pose_vel.py'...\n"}
+[10.199735] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[10.200821] (my_first_package_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[10.202047] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[10.202709] (my_first_package_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[10.203156] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[10.205150] (my_first_package_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[10.205366] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_generator_py.so\n'}
+[10.206671] (my_first_package_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_generator_py.so" to ""\n'}
+[10.206809] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/ament_index/resource_index/rust_packages/my_first_package_msgs\n'}
+[10.206887] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/rust\n'}
+[10.207155] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/rust/src\n'}
+[10.207873] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/rust/src/msg.rs\n'}
+[10.207979] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/rust/src/lib.rs\n'}
+[10.208054] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/rust/src/msg\n'}
+[10.210519] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/rust/src/msg/rmw.rs\n'}
+[10.211763] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/rust/build.rs\n'}
+[10.211839] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/rust/Cargo.toml\n'}
+[10.213714] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/msg/CmdAndPoseVel.idl\n'}
+[10.213876] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/msg/CmdAndPoseVel.msg\n'}
+[10.213950] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/ament_index/resource_index/package_run_dependencies/my_first_package_msgs\n'}
+[10.214020] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/ament_index/resource_index/parent_prefix_path/my_first_package_msgs\n'}
+[10.214831] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/environment/ament_prefix_path.sh\n'}
+[10.214943] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/environment/ament_prefix_path.dsv\n'}
+[10.216074] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/environment/path.sh\n'}
+[10.216222] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/environment/path.dsv\n'}
+[10.216819] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/local_setup.bash\n'}
+[10.216912] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/local_setup.sh\n'}
+[10.217237] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/local_setup.zsh\n'}
+[10.217859] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/local_setup.dsv\n'}
+[10.218577] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/package.dsv\n'}
+[10.219054] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/ament_index/resource_index/packages/my_first_package_msgs\n'}
+[10.219181] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/export_my_first_package_msgs__rosidl_generator_cExport.cmake\n'}
+[10.219274] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/export_my_first_package_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[10.222218] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/export_my_first_package_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[10.224262] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/export_my_first_package_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[10.225844] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/my_first_package_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[10.226649] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/my_first_package_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[10.226805] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/my_first_package_msgs__rosidl_typesupport_cExport.cmake\n'}
+[10.227061] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/my_first_package_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[10.227157] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/export_my_first_package_msgs__rosidl_generator_cppExport.cmake\n'}
+[10.229184] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/export_my_first_package_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[10.233310] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/export_my_first_package_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[10.233439] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/my_first_package_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[10.233523] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/my_first_package_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[10.233944] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/my_first_package_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[10.234021] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/my_first_package_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[10.234109] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/export_my_first_package_msgs__rosidl_generator_pyExport.cmake\n'}
+[10.234175] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/export_my_first_package_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[10.234242] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[10.234306] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[10.234370] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[10.234434] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[10.235228] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[10.235439] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[10.235534] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[10.235608] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/my_first_package_msgsConfig.cmake\n'}
+[10.235676] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/my_first_package_msgsConfig-version.cmake\n'}
+[10.236493] (my_first_package_msgs) StdoutLine: {'line': b'-- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/package.xml\n'}
+[10.248758] (my_first_package_msgs) CommandEnded: {'returncode': 0}
+[10.269086] (-) TimerEvent: {}
+[10.294116] (my_first_package_msgs) JobEnded: {'identifier': 'my_first_package_msgs', 'rc': 0}
+[10.296964] (-) EventReactorShutdown: {}

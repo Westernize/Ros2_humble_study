@@ -1,0 +1,245 @@
+[0.027s] Invoking command in '/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lee/ros2_study/install/my_first_package:/opt/ros/humble /usr/bin/cmake /home/lee/ros2_study/src/my_first_package_msgs -DCMAKE_INSTALL_PREFIX=/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs
+[0.862s] -- The C compiler identification is GNU 11.4.0
+[1.400s] -- The CXX compiler identification is GNU 11.4.0
+[1.460s] -- Detecting C compiler ABI info
+[1.726s] -- Detecting C compiler ABI info - done
+[1.743s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.744s] -- Detecting C compile features
+[1.770s] -- Detecting C compile features - done
+[1.781s] -- Detecting CXX compiler ABI info
+[1.998s] -- Detecting CXX compiler ABI info - done
+[2.010s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.011s] -- Detecting CXX compile features
+[2.012s] -- Detecting CXX compile features - done
+[2.064s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.402s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.737s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[2.770s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.796s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.965s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.563s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[3.901s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.322s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.364s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[4.380s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[4.494s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[4.496s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[4.496s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[4.496s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[4.554s] -- Found PythonExtra: .so  
+[4.827s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.026s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[5.030s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs/rosidl_generator_c>;$<BUILD_INTERFACE:/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs/rosidl_typesupport_fastrtps_c>;$<BUILD_INTERFACE:/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs/rosidl_typesupport_introspection_c>;$<BUILD_INTERFACE:/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs/rosidl_generator_cpp>;$<BUILD_INTERFACE:/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs/rosidl_typesupport_fastrtps_cpp>;$<BUILD_INTERFACE:/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs/rosidl_typesupport_introspection_cpp>;/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs/rosidl_generator_c;/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs/rosidl_generator_py
+[5.030s] -- Configured cppcheck exclude dirs and/or files: 
+[5.040s] -- Added test 'flake8' to check Python code syntax and style conventions
+[5.056s] -- Added test 'lint_cmake' to check CMake code style
+[5.067s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[5.095s] -- Added test 'uncrustify' to check C / C++ code style
+[5.095s] -- Configured uncrustify additional arguments: 
+[5.100s] -- Added test 'xmllint' to check XML markup files
+[5.120s] -- Configuring done
+[5.262s] -- Generating done
+[5.289s] -- Build files have been written to: /home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs
+[5.313s] Invoked command in '/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lee/ros2_study/install/my_first_package:/opt/ros/humble /usr/bin/cmake /home/lee/ros2_study/src/my_first_package_msgs -DCMAKE_INSTALL_PREFIX=/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs
+[5.327s] Invoking command in '/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lee/ros2_study/install/my_first_package:/opt/ros/humble /usr/bin/cmake --build /home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs -- -j6 -l6
+[5.487s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[5.514s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[5.524s] [  9%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[5.561s] [  9%] Built target ament_cmake_python_copy_my_first_package_msgs
+[5.939s] [  9%] Built target my_first_package_msgs__rs
+[6.041s] [  9%] Built target my_first_package_msgs__cpp
+[6.070s] [ 12%] [32mBuilding C object CMakeFiles/my_first_package_msgs__rosidl_generator_c.dir/rosidl_generator_c/my_first_package_msgs/msg/detail/cmd_and_pose_vel__functions.c.o[0m
+[6.090s] running egg_info
+[6.091s] [ 18%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[6.092s] [ 18%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[6.092s] creating my_first_package_msgs.egg-info
+[6.092s] writing my_first_package_msgs.egg-info/PKG-INFO
+[6.092s] writing dependency_links to my_first_package_msgs.egg-info/dependency_links.txt
+[6.092s] writing top-level names to my_first_package_msgs.egg-info/top_level.txt
+[6.094s] writing manifest file 'my_first_package_msgs.egg-info/SOURCES.txt'
+[6.094s] reading manifest file 'my_first_package_msgs.egg-info/SOURCES.txt'
+[6.094s] writing manifest file 'my_first_package_msgs.egg-info/SOURCES.txt'
+[6.108s] [ 21%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[6.171s] [ 21%] Built target ament_cmake_python_build_my_first_package_msgs_egg
+[6.434s] [ 25%] [32m[1mLinking C shared library libmy_first_package_msgs__rosidl_generator_c.so[0m
+[6.575s] [ 25%] Built target my_first_package_msgs__rosidl_generator_c
+[6.603s] [ 28%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[6.604s] [ 31%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[6.613s] [ 34%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[6.641s] [ 37%] [32mBuilding CXX object CMakeFiles/my_first_package_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_first_package_msgs/msg/cmd_and_pose_vel__type_support.cpp.o[0m
+[6.648s] [ 40%] [32mBuilding CXX object CMakeFiles/my_first_package_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_first_package_msgs/msg/detail/dds_fastrtps/cmd_and_pose_vel__type_support.cpp.o[0m
+[6.655s] [ 43%] [32mBuilding CXX object CMakeFiles/my_first_package_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_first_package_msgs/msg/detail/cmd_and_pose_vel__type_support.cpp.o[0m
+[7.015s] [ 46%] [32mBuilding CXX object CMakeFiles/my_first_package_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_first_package_msgs/msg/cmd_and_pose_vel__type_support.cpp.o[0m
+[7.051s] [ 50%] [32mBuilding CXX object CMakeFiles/my_first_package_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_first_package_msgs/msg/detail/cmd_and_pose_vel__type_support_c.cpp.o[0m
+[7.052s] [ 53%] [32mBuilding C object CMakeFiles/my_first_package_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_first_package_msgs/msg/detail/cmd_and_pose_vel__type_support.c.o[0m
+[7.202s] [ 56%] [32m[1mLinking C shared library libmy_first_package_msgs__rosidl_typesupport_introspection_c.so[0m
+[7.230s] [ 59%] [32m[1mLinking CXX shared library libmy_first_package_msgs__rosidl_typesupport_c.so[0m
+[7.306s] [ 59%] Built target my_first_package_msgs__rosidl_typesupport_introspection_c
+[7.349s] [ 59%] Built target my_first_package_msgs__rosidl_typesupport_c
+[7.542s] [ 62%] [32m[1mLinking CXX shared library libmy_first_package_msgs__rosidl_typesupport_cpp.so[0m
+[7.651s] [ 62%] Built target my_first_package_msgs__rosidl_typesupport_cpp
+[7.786s] [ 65%] [32m[1mLinking CXX shared library libmy_first_package_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[7.809s] [ 68%] [32m[1mLinking CXX shared library libmy_first_package_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[7.867s] [ 71%] [32m[1mLinking CXX shared library libmy_first_package_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[7.897s] [ 71%] Built target my_first_package_msgs__rosidl_typesupport_introspection_cpp
+[7.999s] [ 71%] Built target my_first_package_msgs__rosidl_typesupport_fastrtps_c
+[8.054s] [ 71%] Built target my_first_package_msgs__rosidl_typesupport_fastrtps_cpp
+[8.113s] [ 71%] Built target my_first_package_msgs
+[8.166s] [ 75%] [34m[1mGenerating Python code for ROS interfaces[0m
+[8.626s] [ 75%] Built target my_first_package_msgs__py
+[8.689s] [ 78%] [32mBuilding C object CMakeFiles/my_first_package_msgs__rosidl_generator_py.dir/rosidl_generator_py/my_first_package_msgs/msg/_cmd_and_pose_vel_s.c.o[0m
+[9.324s] [ 81%] [32m[1mLinking C shared library rosidl_generator_py/my_first_package_msgs/libmy_first_package_msgs__rosidl_generator_py.so[0m
+[9.448s] [ 81%] Built target my_first_package_msgs__rosidl_generator_py
+[9.551s] [ 84%] [32mBuilding C object CMakeFiles/my_first_package_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/my_first_package_msgs/_my_first_package_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[9.560s] [ 87%] [32mBuilding C object CMakeFiles/my_first_package_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/my_first_package_msgs/_my_first_package_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[9.581s] [ 90%] [32mBuilding C object CMakeFiles/my_first_package_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/my_first_package_msgs/_my_first_package_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[9.786s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[9.794s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[9.820s] [100%] [32m[1mLinking C shared library rosidl_generator_py/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[9.907s] [100%] Built target my_first_package_msgs__rosidl_typesupport_c__pyext
+[9.915s] [100%] Built target my_first_package_msgs__rosidl_typesupport_introspection_c__pyext
+[9.945s] [100%] Built target my_first_package_msgs__rosidl_typesupport_fastrtps_c__pyext
+[9.983s] Invoked command in '/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lee/ros2_study/install/my_first_package:/opt/ros/humble /usr/bin/cmake --build /home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs -- -j6 -l6
+[10.024s] Invoking command in '/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lee/ros2_study/install/my_first_package:/opt/ros/humble /usr/bin/cmake --install /home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs
+[10.045s] -- Install configuration: ""
+[10.046s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/ament_index/resource_index/rosidl_interfaces/my_first_package_msgs
+[10.047s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs
+[10.050s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg
+[10.050s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/cmd_and_pose_vel.h
+[10.050s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/rosidl_generator_c__visibility_control.h
+[10.050s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail
+[10.051s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__functions.h
+[10.051s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__functions.c
+[10.051s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__struct.h
+[10.053s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__type_support.h
+[10.053s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/environment/library_path.sh
+[10.053s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/environment/library_path.dsv
+[10.053s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_generator_c.so
+[10.053s] -- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_generator_c.so" to ""
+[10.054s] -- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs
+[10.054s] -- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg
+[10.054s] -- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail
+[10.054s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__rosidl_typesupport_fastrtps_c.h
+[10.054s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[10.055s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_fastrtps_c.so
+[10.057s] -- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[10.058s] -- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs
+[10.058s] -- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg
+[10.058s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[10.058s] -- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail
+[10.058s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__rosidl_typesupport_introspection_c.h
+[10.058s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__type_support.c
+[10.059s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_introspection_c.so
+[10.061s] -- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_introspection_c.so" to ""
+[10.061s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_c.so
+[10.062s] -- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_c.so" to ""
+[10.062s] -- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs
+[10.062s] -- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg
+[10.062s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[10.064s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/cmd_and_pose_vel.hpp
+[10.064s] -- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail
+[10.064s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__traits.hpp
+[10.064s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__builder.hpp
+[10.065s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__type_support.hpp
+[10.068s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__struct.hpp
+[10.070s] -- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs
+[10.070s] -- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg
+[10.070s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[10.070s] -- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail
+[10.070s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/dds_fastrtps
+[10.071s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__rosidl_typesupport_fastrtps_cpp.hpp
+[10.071s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_fastrtps_cpp.so
+[10.071s] -- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[10.072s] -- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs
+[10.072s] -- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg
+[10.072s] -- Up-to-date: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail
+[10.072s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__rosidl_typesupport_introspection_cpp.hpp
+[10.072s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/include/my_first_package_msgs/my_first_package_msgs/msg/detail/cmd_and_pose_vel__type_support.cpp
+[10.074s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_introspection_cpp.so
+[10.074s] -- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[10.075s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_cpp.so
+[10.076s] -- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_typesupport_cpp.so" to ""
+[10.077s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/environment/pythonpath.sh
+[10.077s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/environment/pythonpath.dsv
+[10.078s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs-0.0.0-py3.10.egg-info
+[10.081s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs-0.0.0-py3.10.egg-info/dependency_links.txt
+[10.082s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs-0.0.0-py3.10.egg-info/SOURCES.txt
+[10.083s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs-0.0.0-py3.10.egg-info/PKG-INFO
+[10.083s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs-0.0.0-py3.10.egg-info/top_level.txt
+[10.084s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs
+[10.084s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/__init__.py
+[10.084s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[10.084s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/libmy_first_package_msgs__rosidl_generator_py.so
+[10.084s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/_my_first_package_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[10.084s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/_my_first_package_msgs_s.ep.rosidl_typesupport_c.c
+[10.085s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[10.086s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/_my_first_package_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[10.086s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[10.087s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/msg
+[10.087s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/msg/__init__.py
+[10.088s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/msg/_cmd_and_pose_vel_s.c
+[10.088s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/msg/_cmd_and_pose_vel.py
+[10.186s] Listing '/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs'...
+[10.187s] Compiling '/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/__init__.py'...
+[10.187s] Listing '/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/msg'...
+[10.187s] Compiling '/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/msg/__init__.py'...
+[10.187s] Compiling '/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/msg/_cmd_and_pose_vel.py'...
+[10.197s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[10.198s] -- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[10.199s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[10.199s] -- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[10.200s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[10.202s] -- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/local/lib/python3.10/dist-packages/my_first_package_msgs/my_first_package_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[10.202s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_generator_py.so
+[10.203s] -- Set runtime path of "/home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/lib/libmy_first_package_msgs__rosidl_generator_py.so" to ""
+[10.204s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/ament_index/resource_index/rust_packages/my_first_package_msgs
+[10.204s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/rust
+[10.204s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/rust/src
+[10.205s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/rust/src/msg.rs
+[10.205s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/rust/src/lib.rs
+[10.205s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/rust/src/msg
+[10.208s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/rust/src/msg/rmw.rs
+[10.209s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/rust/build.rs
+[10.209s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/rust/Cargo.toml
+[10.211s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/msg/CmdAndPoseVel.idl
+[10.211s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/msg/CmdAndPoseVel.msg
+[10.211s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/ament_index/resource_index/package_run_dependencies/my_first_package_msgs
+[10.211s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/ament_index/resource_index/parent_prefix_path/my_first_package_msgs
+[10.212s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/environment/ament_prefix_path.sh
+[10.212s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/environment/ament_prefix_path.dsv
+[10.213s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/environment/path.sh
+[10.213s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/environment/path.dsv
+[10.214s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/local_setup.bash
+[10.214s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/local_setup.sh
+[10.214s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/local_setup.zsh
+[10.215s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/local_setup.dsv
+[10.215s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/package.dsv
+[10.216s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/ament_index/resource_index/packages/my_first_package_msgs
+[10.216s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/export_my_first_package_msgs__rosidl_generator_cExport.cmake
+[10.216s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/export_my_first_package_msgs__rosidl_generator_cExport-noconfig.cmake
+[10.221s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/export_my_first_package_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[10.222s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/export_my_first_package_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[10.223s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/my_first_package_msgs__rosidl_typesupport_introspection_cExport.cmake
+[10.223s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/my_first_package_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[10.224s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/my_first_package_msgs__rosidl_typesupport_cExport.cmake
+[10.224s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/my_first_package_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[10.224s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/export_my_first_package_msgs__rosidl_generator_cppExport.cmake
+[10.230s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/export_my_first_package_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[10.230s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/export_my_first_package_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[10.230s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/my_first_package_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[10.231s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/my_first_package_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[10.231s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/my_first_package_msgs__rosidl_typesupport_cppExport.cmake
+[10.231s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/my_first_package_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[10.231s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/export_my_first_package_msgs__rosidl_generator_pyExport.cmake
+[10.231s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/export_my_first_package_msgs__rosidl_generator_pyExport-noconfig.cmake
+[10.231s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/rosidl_cmake-extras.cmake
+[10.231s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[10.231s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[10.231s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[10.232s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[10.232s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[10.232s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[10.232s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/my_first_package_msgsConfig.cmake
+[10.232s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/cmake/my_first_package_msgsConfig-version.cmake
+[10.233s] -- Installing: /home/lee/ros2_study/src/my_first_package_msgs/install/my_first_package_msgs/share/my_first_package_msgs/package.xml
+[10.246s] Invoked command in '/home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lee/ros2_study/install/my_first_package:/opt/ros/humble /usr/bin/cmake --install /home/lee/ros2_study/src/my_first_package_msgs/build/my_first_package_msgs
