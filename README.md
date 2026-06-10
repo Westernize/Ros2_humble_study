@@ -1,6 +1,7 @@
 # ROS 2 Humble Study 🤖
 
-ROS 2 Humble를 학습하기 위한 프로젝트입니다. **Turtlesim을 활용한 Publisher/Subscriber, Service Server, Action Server 학습**
+ROS 2 Humble를 학습하기 위한 프로젝트입니다. 
+**Turtlesim을 활용한 Publisher/Subscriber, Service Server, Action Server 학습**
 
 **환경: Ubuntu 22.04 LTS + ROS 2 Humble**
 
